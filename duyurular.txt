@@ -1,0 +1,5 @@
+11 Aralık: Linux komut satırı yarışması
+15 Aralık: Nginx ile web sunucusu kurulumu atölyesi
+18 Aralık: Git ve GitHub ile ekip çalışması
+22 Aralık: Dönem sonu buluşması ve pizza
+24 Aralık: Yılbaşı öncesi son toplantı
