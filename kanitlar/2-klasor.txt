@@ -1,0 +1,2 @@
+drwxrwxr-x 2 pinar kulup 4096 Dec  9 13:52 /srv/kulup
+kulup:x:1001:pinar
