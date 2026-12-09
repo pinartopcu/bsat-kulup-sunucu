@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 pinar pinar 492 Dec  9 15:41 kulup-2026-12-09.tar.gz
+srv/kulup/
+srv/kulup/index.html
