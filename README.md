@@ -1,7 +1,7 @@
-cat > README.md << 'EOF'
 # Bilişim Kulübü Sunucusu
 
 Ad Soyad: Pınar Topçu
+
 Port: 8042
 
 ## Yaptıklarım
@@ -26,4 +26,3 @@ Bu ödevde yapay zekâ aracı olarak **Claude** kullandım. Kullandığım yerle
 - `duyuru.sh` betiğinde `SAYI` ve `ZAMAN` satırlarını tamamlamak ve README taslağını hazırlamak.
 
 Komutların hepsini kendi bilgisayarımda kendim çalıştırdım ve çıktıları kendim okudum. Claude'dan çıktıların ne anlama geldiğini de açıklamasını istedim. Duyuru konularını ben seçtim.
-EOF
